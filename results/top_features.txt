@@ -1,0 +1,43 @@
+Top SPAM-indicative n-grams (positive LR coefficients):
+  money
+  bank
+  am
+  mr
+  country
+  account
+  funds
+  fund
+  transaction
+  company
+  business
+  million
+  contact
+  dollars
+  assistance
+  transfer
+  dear
+  sum
+  investment
+  late
+
+Top HAM-indicative n-grams (negative LR coefficients):
+  wrote
+  num num
+  url
+  list
+  python
+  num
+  unsubscribe
+  mailing list
+  email url
+  hi
+  mailing
+  just
+  university
+  version
+  com
+  server
+  see
+  test
+  using
+  ve

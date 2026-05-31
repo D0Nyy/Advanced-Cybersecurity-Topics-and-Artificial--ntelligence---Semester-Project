@@ -1,0 +1,12 @@
+{
+  "n_total": 6660,
+  "n_spam": 3330,
+  "n_ham": 3330,
+  "sources": {
+    "spam": "Nigerian_Fraud.csv (CLAIR, via rokibulroni/Phishing-Email-Dataset mirror)",
+    "ham": "CEAS_08.csv label==0 (via rokibulroni/Phishing-Email-Dataset mirror)"
+  },
+  "min_body_chars": 50,
+  "max_body_chars": 8000,
+  "random_state": 42
+}

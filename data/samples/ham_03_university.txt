@@ -1,0 +1,18 @@
+Dear students,
+
+A reminder that the deadline for submitting the final report for the
+Machine Learning course is next Friday at 23:59. Submissions should be
+uploaded to the course portal in PDF format and include both the report
+and your source code as a single zip archive.
+
+Office hours this week will be on Wednesday from 14:00 to 16:00, in
+room B-204. If you cannot make it in person, feel free to email me your
+questions and I will try to answer them before the deadline.
+
+A few of you asked about the bibliography section: APA or IEEE format
+are both acceptable, just be consistent throughout the document.
+
+Best of luck with the final stretch.
+
+Kind regards,
+Dr. K. Ioannou

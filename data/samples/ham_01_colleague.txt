@@ -1,0 +1,15 @@
+Hi Antonis,
+
+Quick follow-up on the meeting yesterday. Could you send me the revised
+draft of the design doc by Thursday afternoon? I want to take one more
+pass through it before we share it with the wider team on Friday.
+
+Also, are you free for a 30-minute sync on Thursday at 14:00? I'd like
+to walk through the deployment timeline together and make sure we're
+aligned on the rollout plan.
+
+No urgency on the ticket from Mark - he confirmed it can wait until
+next sprint.
+
+Thanks,
+Sara
